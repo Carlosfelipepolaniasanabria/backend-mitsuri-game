@@ -1,0 +1,19 @@
+{
+  "name": "mitsuri-game-picker-backend",
+  "version": "1.0.0",
+  "description": "API REST para selector de videojuegos con arquitectura limpia",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.19.2",
+    "mysql2": "^3.22.5",
+    "uuid": "^9.0.1"
+  }
+}
